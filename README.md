@@ -21,7 +21,7 @@ A descriptive analysis of 100,000 synthetic credit-card transactions. The projec
 The repository includes two CSV files under DATA/. Review each file and its schema before selecting the input for a new analysis run.
 
 ## Highlighted descriptive patterns
-The existing project analysis reports the following comparisons. These are descriptive associations from synthetic data, not causal findings:
+The following values are transcribed from the prior project analysis documentation and are presented as reported results, not independently recalculated during this repository-structure review. They are descriptive associations from synthetic data, not causal findings:
 
 | Segment | Fraud-labelled rate |
 |---|---:|
